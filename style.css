@@ -1,0 +1,105 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial,sans-serif;
+}
+
+body{
+    background: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container{
+    width: 100%;
+    max-width: 500px;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0,0,0,0,.1);
+}
+
+h1{
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.input-box{
+    display: flex;
+    gap: 10px;
+}
+
+.input-box input{
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+.input-box button{
+    border: none;
+    background: blue;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.input-box button:hover{
+    background: #0056b3;
+}
+
+#taskList{
+    margin-top: 20px;
+}
+
+.task{
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    margin-bottom: 10px;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.task.completed span{
+    text-decoration: line-through;
+    color: gray;
+}
+
+.actions{
+    display: flex;
+    gap: 10px;
+}
+
+.complete-btn,
+.delete-btn{
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+    background: none;
+}
+
+.complete-btn{
+    color: green;
+}
+
+.delete-btn{
+    color: red;
+}
+
+/* Responsiveness */
+@media(max-width:500px){
+    .input-box{
+        flex-direction: column;
+    }
+    .input-box button{
+        width: 100px;
+    }
+}
